@@ -1,6 +1,39 @@
-export const categories = ['All projects', 'Support', 'Cloud', 'Networking', 'Security', 'Scripting'];
+export const categories = [
+  'All projects',
+  'Support',
+  'Cloud',
+  'Networking',
+  'Security',
+  'Scripting',
+  'Leadership'
+];
 
 export const projects = [
+  
+  {
+    id: 'familysearch-internship',
+    title: 'FamilySearch – Story Scouting & Cross-Channel Content Creation',
+    type: 'Project-based internship',
+    categories: ['Leadership'],
+    icon: 'layers',
+    color: 'mint',
+    tags: ['Team Leadership', 'Project Management', 'Stakeholder Communication'],
+    summary: 'Led a five-member team in developing 31 social media concepts for FamilySearch, exceeding the revised project target.',
+    context: 'FamilySearch sought meaningful personal and family stories from diverse backgrounds to encourage participation in family history work. As Team Lead, I coordinated a five-member internship team from September to December 2026.',
+    work: [
+      'Led a five-member team in developing 31 social media concepts, achieving 103% of the revised project target, with 29 concepts approved by FamilySearch.',
+      'Conducted eight interviews, evaluated stories for relevance, and developed four social media concepts, achieving a 100% individual approval rate.',
+      'Coordinated project planning, progress reporting, and stakeholder communication, adapting project scope to address challenges while maintaining sponsor quality expectations.'
+    ],
+    result: 'The team exceeded its revised target of 30 concepts, developing 31 concepts with 29 approved by FamilySearch and two undergoing revision. All four of my individually developed concepts received sponsor approval.',
+    evidence: [
+      {
+        label: 'View the final project presentation',
+        file: 'FamilySearch_Final_Presentation.pdf',
+        kind: 'PDF'
+      }
+    ]
+  },
   {
     id: 'windows-server',
     title: 'Windows Server & Active Directory',
